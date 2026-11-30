@@ -43,13 +43,13 @@ theme_app <- bs_theme(
 )
 
 # ggplot style used by every chart
-gg_theme <- theme_minimal(base_size = 16) +
+gg_theme <- theme_minimal(base_size = 14) +
   theme(plot.background = element_rect(fill = INK, colour = NA),
         panel.background = element_rect(fill = INK, colour = NA),
         panel.grid.minor = element_blank(),
         panel.grid.major = element_line(colour = "#2C2C2C"),
-        text = element_text(colour = "#F2F2F2"), axis.text = element_text(colour = "#E0E0E0", size = 14),
-        axis.title = element_text(colour = "#F2F2F2", size = 14),
+        text = element_text(colour = "#F2F2F2"), axis.text = element_text(colour = "#E0E0E0", size = 12),
+        axis.title = element_text(colour = "#F2F2F2", size = 12),
         legend.position = "top", legend.title = element_blank(), legend.text = element_text(size = 14))
 
 # ---- 3. Small building blocks -----------------------------------------------
@@ -187,8 +187,8 @@ page_players <- nav_panel("04 Players",
       sliderInput("min_games", "Show players with at least this many games", min = 5, max = 20, value = 5, step = 1),
       uiOutput("player_card")),
     layout_columns(col_widths = c(6, 6),
-      card(full_screen = TRUE, card_header("Ball-winning vs pressure, league percentile"), plotOutput("scatter_plot", height = "440px")),
-      card(full_screen = TRUE, card_header("Game by game"), plotOutput("trend_plot", height = "440px"))))
+      card(full_screen = TRUE, card_header("Ball-winning vs pressure, league percentile"), plotOutput("scatter_plot", height = "520px")),
+      card(full_screen = TRUE, card_header("Game by game · blue dashed line = his season average"), plotOutput("trend_plot", height = "520px"))))
 )
 
 page_history <- nav_panel("05 Five seasons",
@@ -262,10 +262,11 @@ server <- function(input, output, session) {
       ggplot(aes(pressure_acts_pctile, contested_poss_pctile)) +
       geom_hline(yintercept = 50, colour = "#555", linetype = "dashed") + geom_vline(xintercept = 50, colour = "#555", linetype = "dashed") +
       geom_point(aes(size = games, colour = sel), alpha = .9) +
-      geom_text_repel(aes(label = sub(".* ", "", player_name), colour = sel), size = 4.6, seed = 1,
-                      box.padding = .5, min.segment.length = 0, segment.colour = "#666") +
+      geom_text_repel(aes(label = sub(".* ", "", player_name), colour = sel), size = 3.4, seed = 1,
+                      box.padding = .35, point.padding = .25, force = 2, max.overlaps = Inf,
+                      min.segment.length = .3, segment.colour = "#555", segment.size = .3) +
       scale_colour_manual(values = c(`TRUE` = YEL, `FALSE` = SKY), guide = "none") +
-      scale_size(range = c(2, 7), guide = "none") +
+      scale_size(range = c(1.8, 4.5), guide = "none") +
       coord_cartesian(xlim = c(0, 100), ylim = c(0, 105)) +
       labs(x = "Pressure acts percentile", y = "Contested possessions percentile") + gg_theme
   }, bg = INK, res = 110)
@@ -279,8 +280,7 @@ server <- function(input, output, session) {
       geom_hline(yintercept = mean(d[[input$metric]]), colour = SKY, linetype = "dashed", linewidth = .9) +
       geom_line(colour = YEL, linewidth = 1) + geom_point(colour = YEL, size = 3.5) +
       scale_x_continuous(breaks = seq_len(nrow(d))) +
-      labs(x = "His game number (2026)", y = paste(lab, "per full game"),
-           subtitle = "Blue dashed line = his season average") + gg_theme
+      labs(x = "His game number (2026)", y = paste(lab, "per full game")) + gg_theme
   }, bg = INK, res = 110)
 
   output$player_card <- renderUI({
