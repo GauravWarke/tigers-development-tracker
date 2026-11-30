@@ -18,8 +18,9 @@ library(tidyr)
 library(ggrepel)   # labels that move apart so they do not overlap
 
 # ---- 1. Read the result tables ----------------------------------------------
-root <- if (dir.exists("outputs")) "." else ".."      # works from project or app folder
-read_out <- function(f) read.csv(file.path(root, "outputs", f))
+# All files live in the app's own "data" folder (made by R/05_prepare_app_data.R),
+# so the app runs anywhere: locally, on shinyapps.io, or after cloning the repo.
+read_out <- function(f) read.csv(file.path("data", f))
 
 profile   <- read_out("team_richmond_profile.csv")
 quarters  <- read_out("team_richmond_quarters.csv")
@@ -28,10 +29,7 @@ model     <- read_out("team_margin_model.csv")
 five      <- read_out("richmond_five_seasons.csv")
 young     <- read_out("young_tracker_2026.csv")
 by_game   <- read_out("young_tracker_by_game_2026.csv")
-matches   <- read.csv(file.path(root, "data", "clean", "team_match.csv")) %>%
-  mutate(is_final = as.logical(is_final)) %>%
-  filter(team == "Richmond", season == 2026, !is_final) %>%
-  arrange(round_number)
+matches   <- read_out("richmond_matches_2026.csv")
 
 # ---- 2. Colours and theme ---------------------------------------------------
 YEL <- "#FFD200"; BLK <- "#0E0E0E"; INK <- "#1A1A1A"; MUTE <- "#B0B0B0"; PAPER <- "#F4F2EC"

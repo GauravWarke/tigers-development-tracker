@@ -1,0 +1,6 @@
+"term","estimate","p_value"
+"(Intercept)",0,1
+"contested_poss_diff",0.49,1e-04
+"inside50s_diff",1.25,0
+"pressure_acts_diff",-0.15,0.0039
+"turnovers_diff",-1.13,0
