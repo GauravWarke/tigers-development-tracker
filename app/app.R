@@ -38,8 +38,8 @@ CORAL <- "#FF6B5B"; SKY <- "#5BC8FF"; WHITE <- "#FFFFFF"
 
 theme_app <- bs_theme(
   version = 5, bg = BLK, fg = "#EDEDED", primary = YEL, secondary = MUTE,
-  base_font = font_google("Inter"), heading_font = font_google("Oswald"),
-  code_font = font_google("JetBrains Mono"), "border-radius" = "14px"
+  base_font = font_google("Inter", local = FALSE), heading_font = font_google("Oswald", local = FALSE),
+  code_font = font_google("JetBrains Mono", local = FALSE), "border-radius" = "14px"
 )
 
 # ggplot style used by every chart
