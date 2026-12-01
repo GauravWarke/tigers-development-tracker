@@ -26,3 +26,14 @@
 
 ## Data checks (python/02_clean_and_audit.py, outputs/audit_summary.md)
 19,964 player-match rows, 0 duplicates, 0 missing values in any field used, quarter scores add to final scores in every match, home and away margins cancel in every match. Zero (played, no stat) and missing (no value) are counted separately.
+
+## Match demand metrics (R/06_match_demands.R)
+
+Purpose: the match side of a training-versus-match comparison. These are the numbers a training drill can be compared against. Training data is not public, so the training side is left for club data.
+
+| Metric | Formula | Unit | Comparison group | Exclusions | What it means for the club |
+| --- | --- | --- | --- | --- | --- |
+| Position group | Player's most common named position in 2026: C, WL, WR, R, RR = Midfielders; RK = Rucks; FF, CHF, HFFL, HFFR, FPL, FPR = Forwards; FB, CHB, HBFL, HBFR, BPL, BPR = Backs | group | n/a | Bench names (INT, SUB, EMERG) are not used to set a group | Compares like with like: a midfielder's demands are different from a key back's. |
+| Per full game (match demand) | Average over player-games of count ÷ (time on ground % ÷ 100), for contested possessions, pressure acts, tackles and disposals | count per full game | Richmond; top four; whole league; same position group | Finals; games under 20% time on ground | What one full game asks of a player in that role. A drill can be coded for the same stats and compared. |
+| Top four | The four clubs with the most 2026 home-and-away wins, ties split by percentage: Fremantle, Sydney, Brisbane, Geelong | list | All 18 clubs | Finals | The standard Richmond is aiming for. |
+| Gap to top four | Richmond per full game minus top four per full game; the chart shows it as a % of the top four value | count, or % | Same position group | as above | Below zero = Richmond players in that role did less than players at the best clubs. |

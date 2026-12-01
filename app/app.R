@@ -30,6 +30,7 @@ five      <- read_out("richmond_five_seasons.csv")
 young     <- read_out("young_tracker_2026.csv")
 by_game   <- read_out("young_tracker_by_game_2026.csv")
 matches   <- read_out("richmond_matches_2026.csv")
+demands   <- read_out("match_demands_2026.csv")
 
 # ---- 2. Colours and theme ---------------------------------------------------
 YEL <- "#FFD200"; BLK <- "#0E0E0E"; INK <- "#1A1A1A"; MUTE <- "#B0B0B0"; PAPER <- "#F4F2EC"
@@ -200,8 +201,23 @@ page_history <- nav_panel("05 Five seasons",
     card(card_header("Record by season"), uiOutput("five_table")))
 )
 
-page_limits <- nav_panel("06 Straight talk",
-  page_header("06 / LIMITS", "What this can't tell you",
+page_demands <- nav_panel("07 Match demands",
+  page_header("07 / MATCH DEMANDS", "What a real game asks for",
+              "Per full game, by position group, 2026. These are the match targets a training drill can be compared with."),
+  layout_columns(col_widths = c(4, 8),
+    div(
+      selectInput("demand_group", "Position group", choices = c("Midfielders", "Forwards", "Backs", "Rucks")),
+      div(class = "rt-note", HTML(paste(
+        "<b style='color:#fff'>How to read it:</b> each bar is how much more or less Richmond players did per full game than players in the same position at the top four clubs (Fremantle, Sydney, Brisbane, Geelong). Coral = below, yellow = at or above. The table below has all numbers, including the league average.<br><br>",
+        "<b style='color:#fff'>Use in training:</b> code the same stats in a drill and compare. A drill well below these numbers is easier than a game.<br><br>",
+        "<b style='color:#fff'>Limit:</b> match data only. Richmond's training data would complete the comparison.")))),
+    card(full_screen = TRUE, card_header("Richmond vs the top four"), plotOutput("demand_plot", height = "400px"))),
+  br(),
+  card(card_header("Gap to the top four, all position groups"), uiOutput("demand_table"))
+)
+
+page_limits <- nav_panel("08 Straight talk",
+  page_header("08 / LIMITS", "What this can't tell you",
               "Public data only. These are questions to check with vision, not answers."),
   layout_columns(col_widths = c(6, 6),
     div(class = "rt-card", h4("Limits"), tags$ul(
@@ -221,7 +237,7 @@ page_limits <- nav_panel("06 Straight talk",
 ui <- page_navbar(
   title = span(style = "font-family:Oswald;letter-spacing:.08em", span(style = sprintf("color:%s", YEL), "TIGERS"), " DEVELOPMENT TRACKER"),
   theme = theme_app, header = app_style, fillable = FALSE,
-  page_overview, page_team, page_quarters, page_players, page_history, page_limits
+  page_overview, page_team, page_quarters, page_players, page_history, page_demands, page_limits
 )
 
 # ---- 5. Server: draws the charts ---------------------------------------------
@@ -327,6 +343,44 @@ server <- function(input, output, session) {
       tags$thead(tags$tr(tags$th("Season"), tags$th("Coach"), tags$th(class = "rt-t-num", "W–L–D"), tags$th("Percentage"))),
       tags$tbody(rows),
       tags$caption("Home-and-away only. Yellow bar = percentage 100% or more (scored more than conceded); coral = below 100%."))
+  })
+  # Match demands: dot plot for one position group
+  metric_labels <- c(contested_poss = "Contested possessions", pressure_acts = "Pressure acts",
+                     tackles = "Tackles", disposals = "Disposals")
+  output$demand_plot <- renderPlot({
+    # % gap = (Richmond - top four) / top four x 100. Below zero = Richmond does less than the top four.
+    demands %>% filter(group == input$demand_group) %>%
+      mutate(metric = factor(metric_labels[metric], levels = rev(metric_labels)),
+             pct_gap = 100 * (Richmond - Top.four) / Top.four,
+             side = ifelse(pct_gap >= 0, "At or above top four", "Below top four"),
+             label = sprintf("%+.0f%%  (%.1f vs %.1f)", pct_gap, Richmond, Top.four)) %>%
+      ggplot(aes(pct_gap, metric, fill = side)) +
+      geom_col(width = .55) +
+      geom_vline(xintercept = 0, colour = WHITE, linewidth = .6) +
+      geom_text(aes(label = label, hjust = ifelse(pct_gap >= 0, -0.08, 1.08)), colour = WHITE, size = 4.3) +
+      scale_fill_manual(values = c("At or above top four" = YEL, "Below top four" = CORAL)) +
+      scale_x_continuous(limits = c(-45, 45), labels = function(x) paste0(x, "%")) +
+      labs(x = "Richmond vs top four, per full game (% difference)", y = NULL) + gg_theme
+  }, bg = INK, res = 110)
+
+  # Match demands: table of gaps to the top four
+  output$demand_table <- renderUI({
+    d <- demands %>% mutate(metric = metric_labels[metric]) %>% arrange(group, metric)
+    rows <- lapply(seq_len(nrow(d)), function(i) {
+      r <- d[i, ]
+      gap_col <- if (r$gap_vs_top4 >= 0) YEL else CORAL
+      tags$tr(tags$td(class = "rt-t-season", r$group), tags$td(r$metric),
+              tags$td(class = "rt-t-num", sprintf("%.1f", r$Richmond)),
+              tags$td(class = "rt-t-num", sprintf("%.1f", r$Top.four)),
+              tags$td(class = "rt-t-num", sprintf("%.1f", r$League)),
+              tags$td(class = "rt-t-num", style = sprintf("color:%s;font-weight:600", gap_col), sprintf("%+.1f", r$gap_vs_top4)))
+    })
+    tags$table(class = "rt-table",
+      tags$thead(tags$tr(tags$th("Group"), tags$th("Stat"), tags$th(class = "rt-t-num", "Richmond"),
+                         tags$th(class = "rt-t-num", "Top four"), tags$th(class = "rt-t-num", "League"),
+                         tags$th(class = "rt-t-num", "Gap to top four"))),
+      tags$tbody(rows),
+      tags$caption("Per full game, 2026 home-and-away. Gap = Richmond minus top four: yellow = level or above, coral = below. Top four = most wins, then percentage."))
   })
 }
 

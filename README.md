@@ -13,8 +13,9 @@
 4. `R/04_five_season_summary.R` - Richmond results 2022-2026.
 5. `python/05_young_player_tracker.py` - under-23 tracker.
 6. `python/06_build_brief.py` - builds `outputs/Richmond_2026_Tracker_Brief.pdf`.
-7. `R/05_prepare_app_data.R` - copies the result tables into `app/data`, so the dashboard folder is self-contained.
-8. `app/app.R` - the Shiny dashboard. Run `shiny::runApp("app")` from the project folder. The `app` folder runs on its own, so it can be deployed to shinyapps.io as it is.
+7. `R/06_match_demands.R` - match demands by position group (Richmond, top four, league): the match side of a training-versus-match comparison.
+8. `R/05_prepare_app_data.R` - copies the result tables into `app/data`, so the dashboard folder is self-contained.
+9. `app/app.R` - the Shiny dashboard. Run `shiny::runApp("app")` from the project folder. The `app` folder runs on its own, so it can be deployed to shinyapps.io as it is.
 
 The raw `data` folder is not in this repo: run step 1 to download it again from the AFL website.
 
