@@ -1,0 +1,289 @@
+"team","group","player_games","metric","per_full_game"
+"Adelaide Crows","Backs",137,"contested_poss",5.7
+"Adelaide Crows","Backs",137,"pressure_acts",9
+"Adelaide Crows","Backs",137,"tackles",2.3
+"Adelaide Crows","Backs",137,"disposals",20.4
+"Adelaide Crows","Forwards",204,"contested_poss",7.4
+"Adelaide Crows","Forwards",204,"pressure_acts",15.3
+"Adelaide Crows","Forwards",204,"tackles",3.2
+"Adelaide Crows","Forwards",204,"disposals",18.2
+"Adelaide Crows","Midfielders",153,"contested_poss",10
+"Adelaide Crows","Midfielders",153,"pressure_acts",20.2
+"Adelaide Crows","Midfielders",153,"tackles",5.5
+"Adelaide Crows","Midfielders",153,"disposals",24.6
+"Adelaide Crows","Rucks",24,"contested_poss",10.7
+"Adelaide Crows","Rucks",24,"pressure_acts",19.2
+"Adelaide Crows","Rucks",24,"tackles",6.4
+"Adelaide Crows","Rucks",24,"disposals",15.8
+"Brisbane Lions","Backs",161,"contested_poss",5.1
+"Brisbane Lions","Backs",161,"pressure_acts",11
+"Brisbane Lions","Backs",161,"tackles",1.9
+"Brisbane Lions","Backs",161,"disposals",19.2
+"Brisbane Lions","Forwards",175,"contested_poss",6
+"Brisbane Lions","Forwards",175,"pressure_acts",14.3
+"Brisbane Lions","Forwards",175,"tackles",2.5
+"Brisbane Lions","Forwards",175,"disposals",17
+"Brisbane Lions","Midfielders",139,"contested_poss",10.7
+"Brisbane Lions","Midfielders",139,"pressure_acts",19.6
+"Brisbane Lions","Midfielders",139,"tackles",4.2
+"Brisbane Lions","Midfielders",139,"disposals",28.7
+"Brisbane Lions","Rucks",44,"contested_poss",10.2
+"Brisbane Lions","Rucks",44,"pressure_acts",10.5
+"Brisbane Lions","Rucks",44,"tackles",2
+"Brisbane Lions","Rucks",44,"disposals",16.6
+"Carlton","Backs",156,"contested_poss",5
+"Carlton","Backs",156,"pressure_acts",10.6
+"Carlton","Backs",156,"tackles",2
+"Carlton","Backs",156,"disposals",20.5
+"Carlton","Forwards",187,"contested_poss",6.1
+"Carlton","Forwards",187,"pressure_acts",14.1
+"Carlton","Forwards",187,"tackles",2.8
+"Carlton","Forwards",187,"disposals",17.8
+"Carlton","Midfielders",141,"contested_poss",11
+"Carlton","Midfielders",141,"pressure_acts",20.1
+"Carlton","Midfielders",141,"tackles",4.5
+"Carlton","Midfielders",141,"disposals",29.8
+"Carlton","Rucks",25,"contested_poss",11.5
+"Carlton","Rucks",25,"pressure_acts",13.2
+"Carlton","Rucks",25,"tackles",4.5
+"Carlton","Rucks",25,"disposals",16.9
+"Collingwood","Backs",161,"contested_poss",5.3
+"Collingwood","Backs",161,"pressure_acts",11.5
+"Collingwood","Backs",161,"tackles",2.8
+"Collingwood","Backs",161,"disposals",21.6
+"Collingwood","Forwards",154,"contested_poss",5.7
+"Collingwood","Forwards",154,"pressure_acts",17.1
+"Collingwood","Forwards",154,"tackles",3.8
+"Collingwood","Forwards",154,"disposals",14.8
+"Collingwood","Midfielders",179,"contested_poss",8.7
+"Collingwood","Midfielders",179,"pressure_acts",19.9
+"Collingwood","Midfielders",179,"tackles",4.3
+"Collingwood","Midfielders",179,"disposals",26.6
+"Collingwood","Rucks",30,"contested_poss",12.6
+"Collingwood","Rucks",30,"pressure_acts",13.1
+"Collingwood","Rucks",30,"tackles",3.8
+"Collingwood","Rucks",30,"disposals",20.3
+"Essendon","Backs",172,"contested_poss",5.1
+"Essendon","Backs",172,"pressure_acts",10.9
+"Essendon","Backs",172,"tackles",2.2
+"Essendon","Backs",172,"disposals",20.5
+"Essendon","Forwards",145,"contested_poss",6.5
+"Essendon","Forwards",145,"pressure_acts",14.7
+"Essendon","Forwards",145,"tackles",2.8
+"Essendon","Forwards",145,"disposals",15.5
+"Essendon","Midfielders",155,"contested_poss",8.5
+"Essendon","Midfielders",155,"pressure_acts",20.4
+"Essendon","Midfielders",155,"tackles",4.4
+"Essendon","Midfielders",155,"disposals",24.1
+"Essendon","Rucks",33,"contested_poss",7.5
+"Essendon","Rucks",33,"pressure_acts",13.9
+"Essendon","Rucks",33,"tackles",2.9
+"Essendon","Rucks",33,"disposals",14
+"Fremantle","Backs",160,"contested_poss",5
+"Fremantle","Backs",160,"pressure_acts",8.6
+"Fremantle","Backs",160,"tackles",2
+"Fremantle","Backs",160,"disposals",19.4
+"Fremantle","Forwards",143,"contested_poss",6.3
+"Fremantle","Forwards",143,"pressure_acts",14.4
+"Fremantle","Forwards",143,"tackles",2.8
+"Fremantle","Forwards",143,"disposals",15.9
+"Fremantle","Midfielders",177,"contested_poss",9
+"Fremantle","Midfielders",177,"pressure_acts",18.3
+"Fremantle","Midfielders",177,"tackles",4.5
+"Fremantle","Midfielders",177,"disposals",25.5
+"Fremantle","Rucks",23,"contested_poss",14.1
+"Fremantle","Rucks",23,"pressure_acts",18.5
+"Fremantle","Rucks",23,"tackles",6.8
+"Fremantle","Rucks",23,"disposals",23.6
+"GWS GIANTS","Backs",161,"contested_poss",5.5
+"GWS GIANTS","Backs",161,"pressure_acts",9.9
+"GWS GIANTS","Backs",161,"tackles",2.4
+"GWS GIANTS","Backs",161,"disposals",23.2
+"GWS GIANTS","Forwards",197,"contested_poss",6.8
+"GWS GIANTS","Forwards",197,"pressure_acts",16.8
+"GWS GIANTS","Forwards",197,"tackles",3.5
+"GWS GIANTS","Forwards",197,"disposals",16.8
+"GWS GIANTS","Midfielders",127,"contested_poss",10.6
+"GWS GIANTS","Midfielders",127,"pressure_acts",18.7
+"GWS GIANTS","Midfielders",127,"tackles",4.4
+"GWS GIANTS","Midfielders",127,"disposals",26.9
+"GWS GIANTS","Rucks",34,"contested_poss",11.2
+"GWS GIANTS","Rucks",34,"pressure_acts",17.4
+"GWS GIANTS","Rucks",34,"tackles",5.5
+"GWS GIANTS","Rucks",34,"disposals",17.5
+"Geelong Cats","Backs",197,"contested_poss",6.6
+"Geelong Cats","Backs",197,"pressure_acts",11.5
+"Geelong Cats","Backs",197,"tackles",2.6
+"Geelong Cats","Backs",197,"disposals",21.3
+"Geelong Cats","Forwards",173,"contested_poss",6.2
+"Geelong Cats","Forwards",173,"pressure_acts",14.2
+"Geelong Cats","Forwards",173,"tackles",2.7
+"Geelong Cats","Forwards",173,"disposals",16.8
+"Geelong Cats","Midfielders",126,"contested_poss",10.4
+"Geelong Cats","Midfielders",126,"pressure_acts",21
+"Geelong Cats","Midfielders",126,"tackles",4.8
+"Geelong Cats","Midfielders",126,"disposals",26.2
+"Geelong Cats","Rucks",19,"contested_poss",9.5
+"Geelong Cats","Rucks",19,"pressure_acts",15.7
+"Geelong Cats","Rucks",19,"tackles",3.2
+"Geelong Cats","Rucks",19,"disposals",17.2
+"Gold Coast SUNS","Backs",198,"contested_poss",5.4
+"Gold Coast SUNS","Backs",198,"pressure_acts",11.6
+"Gold Coast SUNS","Backs",198,"tackles",2.3
+"Gold Coast SUNS","Backs",198,"disposals",21.7
+"Gold Coast SUNS","Forwards",193,"contested_poss",6.8
+"Gold Coast SUNS","Forwards",193,"pressure_acts",15.2
+"Gold Coast SUNS","Forwards",193,"tackles",3.1
+"Gold Coast SUNS","Forwards",193,"disposals",16.8
+"Gold Coast SUNS","Midfielders",103,"contested_poss",10.3
+"Gold Coast SUNS","Midfielders",103,"pressure_acts",19.7
+"Gold Coast SUNS","Midfielders",103,"tackles",4.2
+"Gold Coast SUNS","Midfielders",103,"disposals",26.2
+"Gold Coast SUNS","Rucks",29,"contested_poss",9.8
+"Gold Coast SUNS","Rucks",29,"pressure_acts",10.6
+"Gold Coast SUNS","Rucks",29,"tackles",2.9
+"Gold Coast SUNS","Rucks",29,"disposals",13.8
+"Hawthorn","Backs",165,"contested_poss",5.2
+"Hawthorn","Backs",165,"pressure_acts",10.4
+"Hawthorn","Backs",165,"tackles",2.3
+"Hawthorn","Backs",165,"disposals",21
+"Hawthorn","Forwards",176,"contested_poss",6.6
+"Hawthorn","Forwards",176,"pressure_acts",14.5
+"Hawthorn","Forwards",176,"tackles",2.8
+"Hawthorn","Forwards",176,"disposals",18.7
+"Hawthorn","Midfielders",132,"contested_poss",10.4
+"Hawthorn","Midfielders",132,"pressure_acts",21
+"Hawthorn","Midfielders",132,"tackles",4.9
+"Hawthorn","Midfielders",132,"disposals",27.3
+"Hawthorn","Rucks",38,"contested_poss",10.7
+"Hawthorn","Rucks",38,"pressure_acts",15.9
+"Hawthorn","Rucks",38,"tackles",5.2
+"Hawthorn","Rucks",38,"disposals",17.5
+"Melbourne","Backs",171,"contested_poss",5.6
+"Melbourne","Backs",171,"pressure_acts",11.7
+"Melbourne","Backs",171,"tackles",2.5
+"Melbourne","Backs",171,"disposals",19.3
+"Melbourne","Forwards",153,"contested_poss",6.9
+"Melbourne","Forwards",153,"pressure_acts",15.4
+"Melbourne","Forwards",153,"tackles",3.2
+"Melbourne","Forwards",153,"disposals",15.9
+"Melbourne","Midfielders",165,"contested_poss",8.6
+"Melbourne","Midfielders",165,"pressure_acts",18.5
+"Melbourne","Midfielders",165,"tackles",4.1
+"Melbourne","Midfielders",165,"disposals",22.9
+"Melbourne","Rucks",23,"contested_poss",16.1
+"Melbourne","Rucks",23,"pressure_acts",8.1
+"Melbourne","Rucks",23,"tackles",2.3
+"Melbourne","Rucks",23,"disposals",26.1
+"North Melbourne","Backs",184,"contested_poss",4.7
+"North Melbourne","Backs",184,"pressure_acts",9.8
+"North Melbourne","Backs",184,"tackles",2.3
+"North Melbourne","Backs",184,"disposals",21.2
+"North Melbourne","Forwards",166,"contested_poss",5.3
+"North Melbourne","Forwards",166,"pressure_acts",11.7
+"North Melbourne","Forwards",166,"tackles",2.6
+"North Melbourne","Forwards",166,"disposals",14.3
+"North Melbourne","Midfielders",141,"contested_poss",9.7
+"North Melbourne","Midfielders",141,"pressure_acts",19.6
+"North Melbourne","Midfielders",141,"tackles",4.4
+"North Melbourne","Midfielders",141,"disposals",27.8
+"North Melbourne","Rucks",24,"contested_poss",16.9
+"North Melbourne","Rucks",24,"pressure_acts",16.1
+"North Melbourne","Rucks",24,"tackles",6.8
+"North Melbourne","Rucks",24,"disposals",22.1
+"Port Adelaide","Backs",175,"contested_poss",5.3
+"Port Adelaide","Backs",175,"pressure_acts",11.5
+"Port Adelaide","Backs",175,"tackles",2.3
+"Port Adelaide","Backs",175,"disposals",18.3
+"Port Adelaide","Forwards",176,"contested_poss",5.1
+"Port Adelaide","Forwards",176,"pressure_acts",14.1
+"Port Adelaide","Forwards",176,"tackles",2.6
+"Port Adelaide","Forwards",176,"disposals",14.1
+"Port Adelaide","Midfielders",149,"contested_poss",10.2
+"Port Adelaide","Midfielders",149,"pressure_acts",19.3
+"Port Adelaide","Midfielders",149,"tackles",4.7
+"Port Adelaide","Midfielders",149,"disposals",26
+"Port Adelaide","Rucks",22,"contested_poss",11.5
+"Port Adelaide","Rucks",22,"pressure_acts",12.4
+"Port Adelaide","Rucks",22,"tackles",3
+"Port Adelaide","Rucks",22,"disposals",15.9
+"Richmond","Backs",188,"contested_poss",4.9
+"Richmond","Backs",188,"pressure_acts",10.4
+"Richmond","Backs",188,"tackles",2
+"Richmond","Backs",188,"disposals",18.5
+"Richmond","Forwards",157,"contested_poss",5.7
+"Richmond","Forwards",157,"pressure_acts",17.6
+"Richmond","Forwards",157,"tackles",2.9
+"Richmond","Forwards",157,"disposals",14.6
+"Richmond","Midfielders",147,"contested_poss",9.8
+"Richmond","Midfielders",147,"pressure_acts",17.4
+"Richmond","Midfielders",147,"tackles",3.9
+"Richmond","Midfielders",147,"disposals",23.7
+"Richmond","Rucks",25,"contested_poss",12.6
+"Richmond","Rucks",25,"pressure_acts",14.6
+"Richmond","Rucks",25,"tackles",3.4
+"Richmond","Rucks",25,"disposals",19.3
+"St Kilda","Backs",177,"contested_poss",5.6
+"St Kilda","Backs",177,"pressure_acts",11.5
+"St Kilda","Backs",177,"tackles",2.3
+"St Kilda","Backs",177,"disposals",21.7
+"St Kilda","Forwards",166,"contested_poss",7.2
+"St Kilda","Forwards",166,"pressure_acts",14.8
+"St Kilda","Forwards",166,"tackles",3
+"St Kilda","Forwards",166,"disposals",16.9
+"St Kilda","Midfielders",140,"contested_poss",8.7
+"St Kilda","Midfielders",140,"pressure_acts",20.5
+"St Kilda","Midfielders",140,"tackles",4.5
+"St Kilda","Midfielders",140,"disposals",27.2
+"St Kilda","Rucks",20,"contested_poss",9.5
+"St Kilda","Rucks",20,"pressure_acts",8.5
+"St Kilda","Rucks",20,"tackles",1.9
+"St Kilda","Rucks",20,"disposals",17.3
+"Sydney Swans","Backs",173,"contested_poss",5.6
+"Sydney Swans","Backs",173,"pressure_acts",10.7
+"Sydney Swans","Backs",173,"tackles",2.4
+"Sydney Swans","Backs",173,"disposals",21.2
+"Sydney Swans","Forwards",196,"contested_poss",6.7
+"Sydney Swans","Forwards",196,"pressure_acts",17.2
+"Sydney Swans","Forwards",196,"tackles",3.6
+"Sydney Swans","Forwards",196,"disposals",16.6
+"Sydney Swans","Midfielders",107,"contested_poss",10.3
+"Sydney Swans","Midfielders",107,"pressure_acts",19.1
+"Sydney Swans","Midfielders",107,"tackles",4.3
+"Sydney Swans","Midfielders",107,"disposals",28.2
+"Sydney Swans","Rucks",26,"contested_poss",15.6
+"Sydney Swans","Rucks",26,"pressure_acts",14.4
+"Sydney Swans","Rucks",26,"tackles",4.5
+"Sydney Swans","Rucks",26,"disposals",24
+"West Coast Eagles","Backs",179,"contested_poss",5.3
+"West Coast Eagles","Backs",179,"pressure_acts",10.9
+"West Coast Eagles","Backs",179,"tackles",2.2
+"West Coast Eagles","Backs",179,"disposals",19.7
+"West Coast Eagles","Forwards",187,"contested_poss",6.1
+"West Coast Eagles","Forwards",187,"pressure_acts",16.2
+"West Coast Eagles","Forwards",187,"tackles",3.5
+"West Coast Eagles","Forwards",187,"disposals",15.4
+"West Coast Eagles","Midfielders",120,"contested_poss",10.5
+"West Coast Eagles","Midfielders",120,"pressure_acts",19.2
+"West Coast Eagles","Midfielders",120,"tackles",4.3
+"West Coast Eagles","Midfielders",120,"disposals",24.4
+"West Coast Eagles","Rucks",23,"contested_poss",12.2
+"West Coast Eagles","Rucks",23,"pressure_acts",15.6
+"West Coast Eagles","Rucks",23,"tackles",4.2
+"West Coast Eagles","Rucks",23,"disposals",16.3
+"Western Bulldogs","Backs",177,"contested_poss",4.7
+"Western Bulldogs","Backs",177,"pressure_acts",9.5
+"Western Bulldogs","Backs",177,"tackles",2.2
+"Western Bulldogs","Backs",177,"disposals",17.6
+"Western Bulldogs","Forwards",187,"contested_poss",7.4
+"Western Bulldogs","Forwards",187,"pressure_acts",17.4
+"Western Bulldogs","Forwards",187,"tackles",3.2
+"Western Bulldogs","Forwards",187,"disposals",17.9
+"Western Bulldogs","Midfielders",147,"contested_poss",9.5
+"Western Bulldogs","Midfielders",147,"pressure_acts",19.7
+"Western Bulldogs","Midfielders",147,"tackles",4.4
+"Western Bulldogs","Midfielders",147,"disposals",25.3
+"Western Bulldogs","Rucks",15,"contested_poss",9.3
+"Western Bulldogs","Rucks",15,"pressure_acts",11.2
+"Western Bulldogs","Rucks",15,"tackles",3.2
+"Western Bulldogs","Rucks",15,"disposals",19.5

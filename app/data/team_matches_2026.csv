@@ -1,0 +1,415 @@
+"team","round_number","opponent","score","opp_score","margin","contested_poss_diff","inside50s_diff","clearances_diff","turnovers_diff","pressure_acts_diff","tackles_diff"
+"Adelaide Crows",1,"Collingwood",93,79,14,24,-4,0,-8,-11,-4
+"Adelaide Crows",2,"Western Bulldogs",88,94,-6,-12,-6,-7,-6,13,-25
+"Adelaide Crows",3,"Geelong Cats",60,68,-8,-32,-22,-7,9,24,-4
+"Adelaide Crows",4,"Fremantle",76,78,-2,-15,-7,0,-2,47,13
+"Adelaide Crows",5,"Carlton",114,86,28,11,-4,-5,-1,-14,-16
+"Adelaide Crows",6,"St Kilda",103,102,1,2,9,0,0,9,14
+"Adelaide Crows",7,"Brisbane Lions",75,127,-52,-22,-21,-15,4,9,9
+"Adelaide Crows",8,"Port Adelaide",76,75,1,6,20,-3,-3,3,12
+"Adelaide Crows",9,"Richmond",98,61,37,-9,9,2,-10,49,24
+"Adelaide Crows",10,"North Melbourne",133,65,68,26,5,9,-2,13,31
+"Adelaide Crows",11,"Hawthorn",66,75,-9,7,7,-14,-2,-22,3
+"Adelaide Crows",13,"Geelong Cats",75,74,1,-18,-2,-2,7,43,26
+"Adelaide Crows",14,"Western Bulldogs",121,64,57,20,-3,-7,-9,-35,14
+"Adelaide Crows",15,"Melbourne",79,62,17,-12,-3,-11,-14,40,18
+"Adelaide Crows",16,"Port Adelaide",71,97,-26,-6,-7,-20,2,-32,0
+"Adelaide Crows",17,"West Coast Eagles",99,74,25,5,12,2,2,-16,2
+"Adelaide Crows",18,"Gold Coast SUNS",128,49,79,27,21,18,-4,9,35
+"Adelaide Crows",19,"Sydney Swans",87,71,16,17,-3,13,2,-8,12
+"Adelaide Crows",20,"Collingwood",74,108,-34,-10,-2,3,6,52,1
+"Adelaide Crows",21,"Essendon",145,73,72,6,9,6,2,-5,2
+"Adelaide Crows",22,"Richmond",63,54,9,12,-1,-1,5,-12,8
+"Adelaide Crows",23,"Fremantle",88,112,-24,1,-14,-6,0,12,-14
+"Adelaide Crows",24,"GWS GIANTS",157,101,56,44,8,11,-7,-34,-9
+"Brisbane Lions",0,"Western Bulldogs",106,111,-5,17,13,6,0,-7,-9
+"Brisbane Lions",1,"Sydney Swans",60,104,-44,0,-19,22,19,29,-7
+"Brisbane Lions",3,"St Kilda",113,80,33,6,-4,14,10,-56,-8
+"Brisbane Lions",4,"Collingwood",119,65,54,39,19,18,-12,-59,-13
+"Brisbane Lions",5,"North Melbourne",92,66,26,-4,14,3,-4,30,3
+"Brisbane Lions",6,"Melbourne",102,104,-2,2,-2,5,-3,22,-19
+"Brisbane Lions",7,"Adelaide Crows",127,75,52,22,21,15,-4,-9,-9
+"Brisbane Lions",8,"Essendon",143,79,64,11,10,-4,2,29,8
+"Brisbane Lions",9,"Carlton",100,89,11,-20,-5,11,2,48,12
+"Brisbane Lions",10,"Geelong Cats",76,117,-41,5,-10,10,13,10,-19
+"Brisbane Lions",11,"GWS GIANTS",88,166,-78,-13,-26,-2,7,35,-37
+"Brisbane Lions",12,"Fremantle",78,103,-25,-2,12,11,10,30,-9
+"Brisbane Lions",13,"Gold Coast SUNS",106,75,31,12,22,10,-2,16,15
+"Brisbane Lions",14,"Richmond",115,80,35,13,5,9,4,-12,-4
+"Brisbane Lions",16,"Sydney Swans",126,83,43,-2,6,13,5,64,2
+"Brisbane Lions",17,"Geelong Cats",123,101,22,-11,-17,-2,11,7,-2
+"Brisbane Lions",18,"Essendon",149,59,90,17,30,14,1,-60,-16
+"Brisbane Lions",19,"West Coast Eagles",93,69,24,10,9,-4,-5,-31,-13
+"Brisbane Lions",20,"Port Adelaide",126,67,59,-2,18,2,-5,-3,13
+"Brisbane Lions",21,"Carlton",78,154,-76,-10,-13,-10,1,28,1
+"Brisbane Lions",22,"Hawthorn",125,58,67,11,15,-11,-17,-21,1
+"Brisbane Lions",23,"Gold Coast SUNS",95,53,42,-10,-7,-5,-1,-6,12
+"Brisbane Lions",24,"Collingwood",159,96,63,14,11,16,6,-33,-26
+"Carlton",0,"Sydney Swans",69,132,-63,17,-17,-1,4,-31,-29
+"Carlton",1,"Richmond",75,71,4,11,-17,8,-1,-28,4
+"Carlton",3,"Melbourne",77,100,-23,5,-13,-2,4,-26,-28
+"Carlton",4,"North Melbourne",86,96,-10,-10,-8,4,2,22,-7
+"Carlton",5,"Adelaide Crows",86,114,-28,-11,4,5,1,14,16
+"Carlton",6,"Collingwood",83,88,-5,19,-14,-2,-5,-24,0
+"Carlton",7,"Fremantle",89,103,-14,3,2,-5,-4,18,-1
+"Carlton",8,"St Kilda",69,108,-39,-6,4,-10,-5,-16,-7
+"Carlton",9,"Brisbane Lions",89,100,-11,20,5,-11,-2,-48,-12
+"Carlton",10,"Western Bulldogs",74,62,12,31,17,9,-2,-21,-2
+"Carlton",11,"Port Adelaide",92,58,34,-1,2,-8,-9,-30,-10
+"Carlton",12,"Geelong Cats",88,84,4,13,-6,13,1,-32,3
+"Carlton",13,"Essendon",72,67,5,-25,-4,-7,-7,6,6
+"Carlton",15,"GWS GIANTS",88,65,23,12,15,4,-10,-19,-5
+"Carlton",16,"West Coast Eagles",117,64,53,28,12,14,0,-56,13
+"Carlton",17,"Richmond",74,72,2,13,1,-12,-7,-18,-4
+"Carlton",18,"Hawthorn",39,103,-64,-24,-12,-12,5,51,20
+"Carlton",19,"Collingwood",69,90,-21,-13,2,2,0,-40,-24
+"Carlton",20,"Gold Coast SUNS",110,97,13,29,5,11,-7,-36,18
+"Carlton",21,"Brisbane Lions",154,78,76,10,13,10,-1,-28,-1
+"Carlton",22,"St Kilda",106,62,44,1,12,-7,0,7,18
+"Carlton",23,"Western Bulldogs",82,82,0,9,-10,3,0,-29,7
+"Carlton",24,"Fremantle",119,82,37,22,10,13,2,-53,-12
+"Collingwood",0,"St Kilda",78,66,12,-15,-23,-2,-3,13,-4
+"Collingwood",1,"Adelaide Crows",79,93,-14,-24,4,0,8,11,4
+"Collingwood",3,"GWS GIANTS",87,54,33,5,-8,-2,-2,43,6
+"Collingwood",4,"Brisbane Lions",65,119,-54,-39,-19,-18,12,59,13
+"Collingwood",5,"Fremantle",39,45,-6,-9,16,-4,-6,19,29
+"Collingwood",6,"Carlton",88,83,5,-19,14,2,5,24,0
+"Collingwood",7,"Essendon",137,60,77,33,28,1,-14,-37,-4
+"Collingwood",8,"Hawthorn",93,93,0,-29,-28,-16,2,102,8
+"Collingwood",9,"Geelong Cats",68,122,-54,-3,7,0,-2,24,10
+"Collingwood",10,"Sydney Swans",75,81,-6,-15,-15,-3,1,31,18
+"Collingwood",11,"West Coast Eagles",92,82,10,7,-7,-4,-10,53,30
+"Collingwood",12,"Western Bulldogs",93,97,-4,-7,-15,-6,-9,-17,10
+"Collingwood",13,"Melbourne",75,83,-8,7,-3,4,3,-29,8
+"Collingwood",15,"Port Adelaide",78,52,26,-4,-8,0,1,-30,-4
+"Collingwood",16,"Richmond",106,72,34,-14,5,-1,-10,43,24
+"Collingwood",17,"Gold Coast SUNS",104,98,6,-12,3,3,-8,44,32
+"Collingwood",18,"North Melbourne",89,85,4,-6,2,-5,5,11,22
+"Collingwood",19,"Carlton",90,69,21,13,-2,-2,0,40,24
+"Collingwood",20,"Adelaide Crows",108,74,34,10,2,-3,-6,-52,-1
+"Collingwood",21,"Geelong Cats",72,97,-25,1,-22,-17,-14,7,9
+"Collingwood",22,"West Coast Eagles",117,98,19,14,12,11,-8,-15,6
+"Collingwood",23,"Hawthorn",92,92,0,3,13,12,9,-24,37
+"Collingwood",24,"Brisbane Lions",96,159,-63,-14,-11,-16,-6,33,26
+"Essendon",1,"Hawthorn",83,145,-62,-5,-29,-13,10,-8,-6
+"Essendon",2,"Port Adelaide",70,133,-63,0,-17,-16,-2,-32,-6
+"Essendon",3,"North Melbourne",69,81,-12,-11,3,-10,-10,41,15
+"Essendon",4,"Western Bulldogs",65,99,-34,-19,-18,-14,-3,88,6
+"Essendon",5,"Melbourne",113,68,45,27,2,8,-6,-50,-9
+"Essendon",6,"Gold Coast SUNS",110,119,-9,-6,-5,8,13,55,21
+"Essendon",7,"Collingwood",60,137,-77,-33,-28,-1,14,37,4
+"Essendon",8,"Brisbane Lions",79,143,-64,-11,-10,4,-2,-29,-8
+"Essendon",9,"GWS GIANTS",89,103,-14,4,15,-4,-6,13,3
+"Essendon",10,"Fremantle",61,104,-43,0,-5,4,0,34,-1
+"Essendon",11,"Richmond",56,74,-18,1,4,-6,1,-13,-8
+"Essendon",12,"West Coast Eagles",55,85,-30,2,-15,22,19,2,11
+"Essendon",13,"Carlton",67,72,-5,25,4,7,7,-6,-6
+"Essendon",14,"Melbourne",50,95,-45,-32,-23,-9,8,48,0
+"Essendon",16,"North Melbourne",65,79,-14,-3,-11,-3,7,32,-16
+"Essendon",17,"St Kilda",50,117,-67,-6,-18,-1,13,26,-19
+"Essendon",18,"Brisbane Lions",59,149,-90,-17,-30,-14,-1,60,16
+"Essendon",19,"GWS GIANTS",67,64,3,13,3,17,10,14,-7
+"Essendon",20,"Hawthorn",39,132,-93,-26,-32,-12,7,126,12
+"Essendon",21,"Adelaide Crows",73,145,-72,-6,-9,-6,-2,5,-2
+"Essendon",22,"Geelong Cats",50,117,-67,-14,-11,-12,6,59,2
+"Essendon",23,"Sydney Swans",76,112,-36,-7,-4,-7,-4,51,15
+"Essendon",24,"Port Adelaide",95,105,-10,6,7,0,-6,7,26
+"Fremantle",1,"Geelong Cats",100,110,-10,12,-14,14,2,-6,5
+"Fremantle",2,"Melbourne",118,70,48,19,2,3,-1,-63,-10
+"Fremantle",3,"Richmond",103,43,60,33,29,15,-6,-32,8
+"Fremantle",4,"Adelaide Crows",78,76,2,15,7,0,2,-47,-13
+"Fremantle",5,"Collingwood",45,39,6,9,-16,4,6,-19,-29
+"Fremantle",6,"West Coast Eagles",97,41,56,-5,-1,2,-1,4,3
+"Fremantle",7,"Carlton",103,89,14,-3,-2,5,4,-18,1
+"Fremantle",8,"Western Bulldogs",114,102,12,-4,11,8,5,31,20
+"Fremantle",9,"Hawthorn",88,73,15,-10,15,12,-3,20,16
+"Fremantle",10,"Essendon",104,61,43,0,5,-4,0,-34,1
+"Fremantle",11,"St Kilda",104,74,30,17,16,-7,-10,-40,-1
+"Fremantle",12,"Brisbane Lions",103,78,25,2,-12,-11,-10,-30,9
+"Fremantle",13,"North Melbourne",155,31,124,13,25,7,-5,-37,0
+"Fremantle",15,"Geelong Cats",99,90,9,8,10,4,-4,4,19
+"Fremantle",16,"Gold Coast SUNS",80,29,51,-14,14,-12,-11,-33,22
+"Fremantle",17,"GWS GIANTS",88,109,-21,-12,-15,-14,-4,23,9
+"Fremantle",18,"Sydney Swans",111,73,38,25,18,8,-4,-59,-20
+"Fremantle",19,"Port Adelaide",103,75,28,11,8,0,0,-33,9
+"Fremantle",20,"West Coast Eagles",112,42,70,22,17,7,-6,-5,11
+"Fremantle",21,"Western Bulldogs",78,41,37,-20,16,-8,-11,35,1
+"Fremantle",22,"Melbourne",109,113,-4,-25,-5,11,14,17,-9
+"Fremantle",23,"Adelaide Crows",112,88,24,-1,14,6,0,-12,14
+"Fremantle",24,"Carlton",82,119,-37,-22,-10,-13,-2,53,12
+"GWS GIANTS",0,"Hawthorn",122,95,27,11,5,7,10,4,7
+"GWS GIANTS",1,"Western Bulldogs",53,134,-81,-7,-5,-19,-4,25,13
+"GWS GIANTS",2,"St Kilda",74,78,-4,-1,9,-3,2,-58,22
+"GWS GIANTS",3,"Collingwood",54,87,-33,-5,8,2,2,-43,-6
+"GWS GIANTS",5,"Richmond",131,75,56,17,-5,-4,-7,-86,-2
+"GWS GIANTS",6,"Sydney Swans",66,107,-41,13,-11,-21,-24,-26,5
+"GWS GIANTS",7,"North Melbourne",105,98,7,0,2,-2,-1,9,-4
+"GWS GIANTS",8,"Gold Coast SUNS",63,83,-20,14,-9,8,9,-30,2
+"GWS GIANTS",9,"Essendon",103,89,14,-4,-15,4,6,-13,-3
+"GWS GIANTS",10,"West Coast Eagles",71,88,-17,6,-5,2,-1,-58,-4
+"GWS GIANTS",11,"Brisbane Lions",166,88,78,13,26,2,-7,-35,37
+"GWS GIANTS",12,"Melbourne",119,70,49,-11,-16,-8,-5,-10,7
+"GWS GIANTS",14,"St Kilda",88,96,-8,0,8,10,8,-47,-26
+"GWS GIANTS",15,"Carlton",65,88,-23,-12,-15,-4,10,19,5
+"GWS GIANTS",16,"Hawthorn",82,96,-14,6,-23,-24,-10,-15,15
+"GWS GIANTS",17,"Fremantle",109,88,21,12,15,14,4,-23,-9
+"GWS GIANTS",18,"Geelong Cats",86,73,13,20,-7,8,3,-24,3
+"GWS GIANTS",19,"Essendon",64,67,-3,-13,-3,-17,-10,-14,7
+"GWS GIANTS",20,"Sydney Swans",88,139,-51,-12,-6,-21,-3,21,-6
+"GWS GIANTS",21,"Port Adelaide",75,63,12,-6,2,-2,-4,-48,4
+"GWS GIANTS",22,"Gold Coast SUNS",77,79,-2,4,10,-8,-2,-6,-5
+"GWS GIANTS",23,"West Coast Eagles",111,57,54,4,0,-3,-5,-23,5
+"GWS GIANTS",24,"Adelaide Crows",101,157,-56,-44,-8,-11,7,34,9
+"Geelong Cats",0,"Gold Coast SUNS",69,125,-56,-9,-21,7,12,19,-8
+"Geelong Cats",1,"Fremantle",110,100,10,-12,14,-14,-2,6,-5
+"Geelong Cats",3,"Adelaide Crows",68,60,8,32,22,7,-9,-24,4
+"Geelong Cats",4,"Hawthorn",91,92,-1,-17,1,-5,11,41,-8
+"Geelong Cats",5,"West Coast Eagles",122,76,46,25,25,8,-9,14,20
+"Geelong Cats",6,"Western Bulldogs",131,56,75,4,26,-2,-14,-16,2
+"Geelong Cats",7,"Port Adelaide",65,95,-30,-1,-23,-18,9,15,-13
+"Geelong Cats",8,"North Melbourne",135,86,49,-5,10,-2,-1,10,-2
+"Geelong Cats",9,"Collingwood",122,68,54,3,-7,0,2,-24,-10
+"Geelong Cats",10,"Brisbane Lions",117,76,41,-5,10,-10,-13,-10,19
+"Geelong Cats",11,"Sydney Swans",107,80,27,15,24,4,-5,-31,-34
+"Geelong Cats",12,"Carlton",84,88,-4,-13,6,-13,-1,32,-3
+"Geelong Cats",13,"Adelaide Crows",74,75,-1,18,2,2,-7,-43,-26
+"Geelong Cats",14,"Gold Coast SUNS",105,60,45,16,15,11,-3,35,-2
+"Geelong Cats",15,"Fremantle",90,99,-9,-8,-10,-4,4,-4,-19
+"Geelong Cats",17,"Brisbane Lions",101,123,-22,11,17,2,-11,-7,2
+"Geelong Cats",18,"GWS GIANTS",73,86,-13,-20,7,-8,-3,24,-3
+"Geelong Cats",19,"St Kilda",102,75,27,0,13,2,-7,-17,-29
+"Geelong Cats",20,"Melbourne",117,97,20,-3,11,0,-1,8,-3
+"Geelong Cats",21,"Collingwood",97,72,25,-1,22,17,14,-7,-9
+"Geelong Cats",22,"Essendon",117,50,67,14,11,12,-6,-59,-2
+"Geelong Cats",23,"North Melbourne",125,110,15,-9,20,-13,-11,32,3
+"Geelong Cats",24,"Richmond",133,76,57,4,18,-11,-14,-62,10
+"Gold Coast SUNS",0,"Geelong Cats",125,69,56,9,21,-7,-12,-19,8
+"Gold Coast SUNS",1,"West Coast Eagles",131,72,59,8,21,6,-4,-49,-27
+"Gold Coast SUNS",2,"Richmond",128,60,68,-5,25,-11,-15,-14,-2
+"Gold Coast SUNS",4,"Melbourne",89,109,-20,-22,-14,-11,5,-17,-5
+"Gold Coast SUNS",5,"Sydney Swans",68,100,-32,-16,-6,-4,5,3,-45
+"Gold Coast SUNS",6,"Essendon",119,110,9,6,5,-8,-13,-55,-21
+"Gold Coast SUNS",7,"Hawthorn",63,112,-49,-9,6,-3,9,61,-18
+"Gold Coast SUNS",8,"GWS GIANTS",83,63,20,-14,9,-8,-9,30,-2
+"Gold Coast SUNS",9,"St Kilda",89,60,29,-7,3,-18,-15,8,-3
+"Gold Coast SUNS",10,"Port Adelaide",98,73,25,2,7,-11,-4,-22,-3
+"Gold Coast SUNS",11,"North Melbourne",105,111,-6,14,-1,3,0,-23,-7
+"Gold Coast SUNS",13,"Brisbane Lions",75,106,-31,-12,-22,-10,2,-16,-15
+"Gold Coast SUNS",14,"Geelong Cats",60,105,-45,-16,-15,-11,3,-35,2
+"Gold Coast SUNS",15,"Hawthorn",97,113,-16,25,10,-4,-2,-27,-10
+"Gold Coast SUNS",16,"Fremantle",29,80,-51,14,-14,12,11,33,-22
+"Gold Coast SUNS",17,"Collingwood",98,104,-6,12,-3,-3,8,-44,-32
+"Gold Coast SUNS",18,"Adelaide Crows",49,128,-79,-27,-21,-18,4,-9,-35
+"Gold Coast SUNS",19,"Western Bulldogs",68,77,-9,18,10,8,5,-43,20
+"Gold Coast SUNS",20,"Carlton",97,110,-13,-29,-5,-11,7,36,-18
+"Gold Coast SUNS",21,"Melbourne",105,114,-9,-3,3,5,3,9,-10
+"Gold Coast SUNS",22,"GWS GIANTS",79,77,2,-4,-10,8,2,6,5
+"Gold Coast SUNS",23,"Brisbane Lions",53,95,-42,10,7,5,1,6,-12
+"Gold Coast SUNS",24,"St Kilda",103,80,23,5,-1,8,-6,2,-8
+"Hawthorn",0,"GWS GIANTS",95,122,-27,-11,-5,-7,-10,-4,-7
+"Hawthorn",1,"Essendon",145,83,62,5,29,13,-10,8,6
+"Hawthorn",2,"Sydney Swans",99,82,17,26,-3,-2,-11,-32,-4
+"Hawthorn",4,"Geelong Cats",92,91,1,17,-1,5,-11,-41,8
+"Hawthorn",5,"Western Bulldogs",104,64,40,21,1,12,-1,-7,3
+"Hawthorn",6,"Port Adelaide",89,86,3,15,7,-4,-2,-30,11
+"Hawthorn",7,"Gold Coast SUNS",112,63,49,9,-6,3,-9,-61,18
+"Hawthorn",8,"Collingwood",93,93,0,29,28,16,-2,-102,-8
+"Hawthorn",9,"Fremantle",73,88,-15,10,-15,-12,3,-20,-16
+"Hawthorn",10,"Melbourne",81,120,-39,-11,1,-4,3,-47,-8
+"Hawthorn",11,"Adelaide Crows",75,66,9,-7,-7,14,2,22,-3
+"Hawthorn",12,"St Kilda",119,67,52,-17,12,1,3,-43,8
+"Hawthorn",13,"Western Bulldogs",71,77,-6,14,18,4,-8,-47,3
+"Hawthorn",15,"Gold Coast SUNS",113,97,16,-25,-10,4,2,27,10
+"Hawthorn",16,"GWS GIANTS",96,82,14,-6,23,24,10,15,-15
+"Hawthorn",17,"Melbourne",90,125,-35,-17,2,-15,9,3,-20
+"Hawthorn",18,"Carlton",103,39,64,24,12,12,-5,-51,-20
+"Hawthorn",19,"Richmond",122,52,70,2,9,-6,-10,-17,18
+"Hawthorn",20,"Essendon",132,39,93,26,32,12,-7,-126,-12
+"Hawthorn",21,"North Melbourne",99,83,16,0,21,-2,-10,-3,-9
+"Hawthorn",22,"Brisbane Lions",58,125,-67,-11,-15,11,17,21,-1
+"Hawthorn",23,"Collingwood",92,92,0,-3,-13,-12,-9,24,-37
+"Hawthorn",24,"West Coast Eagles",107,45,62,4,20,8,2,30,16
+"Melbourne",1,"St Kilda",120,107,13,-10,3,-5,1,10,1
+"Melbourne",2,"Fremantle",70,118,-48,-19,-2,-3,1,63,10
+"Melbourne",3,"Carlton",100,77,23,-5,13,2,-4,26,28
+"Melbourne",4,"Gold Coast SUNS",109,89,20,22,14,11,-5,17,5
+"Melbourne",5,"Essendon",68,113,-45,-27,-2,-8,6,50,9
+"Melbourne",6,"Brisbane Lions",104,102,2,-2,2,-5,3,-22,19
+"Melbourne",7,"Richmond",126,72,54,21,14,6,-3,1,-2
+"Melbourne",8,"Sydney Swans",114,131,-17,6,-4,1,7,37,1
+"Melbourne",9,"West Coast Eagles",99,67,32,5,11,2,0,19,12
+"Melbourne",10,"Hawthorn",120,81,39,11,-1,4,-3,47,8
+"Melbourne",11,"Western Bulldogs",90,93,-3,-10,-10,-9,-8,32,10
+"Melbourne",12,"GWS GIANTS",70,119,-49,11,16,8,5,10,-7
+"Melbourne",13,"Collingwood",83,75,8,-7,3,-4,-3,29,-8
+"Melbourne",14,"Essendon",95,50,45,32,23,9,-8,-48,0
+"Melbourne",15,"Adelaide Crows",62,79,-17,12,3,11,14,-40,-18
+"Melbourne",17,"Hawthorn",125,90,35,17,-2,15,-9,-3,20
+"Melbourne",18,"Richmond",111,65,46,7,16,-6,-11,-22,20
+"Melbourne",19,"North Melbourne",92,76,16,4,-5,2,-6,5,-9
+"Melbourne",20,"Geelong Cats",97,117,-20,3,-11,0,1,-8,3
+"Melbourne",21,"Gold Coast SUNS",114,105,9,3,-3,-5,-3,-9,10
+"Melbourne",22,"Fremantle",113,109,4,25,5,-11,-14,-17,9
+"Melbourne",23,"Port Adelaide",132,56,76,24,13,-14,-28,-33,20
+"Melbourne",24,"Western Bulldogs",87,108,-21,-3,9,9,3,33,17
+"North Melbourne",1,"Port Adelaide",113,67,46,20,4,11,-2,-34,6
+"North Melbourne",2,"West Coast Eagles",94,111,-17,-20,-11,9,13,-7,3
+"North Melbourne",3,"Essendon",81,69,12,11,-3,10,10,-41,-15
+"North Melbourne",4,"Carlton",96,86,10,10,8,-4,-2,-22,7
+"North Melbourne",5,"Brisbane Lions",66,92,-26,4,-14,-3,4,-30,-3
+"North Melbourne",6,"Richmond",130,55,75,24,9,8,-8,-87,0
+"North Melbourne",7,"GWS GIANTS",98,105,-7,0,-2,2,1,-9,4
+"North Melbourne",8,"Geelong Cats",86,135,-49,5,-10,2,1,-10,2
+"North Melbourne",9,"Sydney Swans",97,105,-8,1,16,3,-1,-4,-8
+"North Melbourne",10,"Adelaide Crows",65,133,-68,-26,-5,-9,2,-13,-31
+"North Melbourne",11,"Gold Coast SUNS",111,105,6,-14,1,-3,0,23,7
+"North Melbourne",13,"Fremantle",31,155,-124,-13,-25,-7,5,37,0
+"North Melbourne",14,"West Coast Eagles",74,73,1,4,-6,4,3,17,26
+"North Melbourne",15,"Richmond",73,48,25,6,-2,2,-7,5,18
+"North Melbourne",16,"Essendon",79,65,14,3,11,3,-7,-32,16
+"North Melbourne",17,"Port Adelaide",52,73,-21,9,-15,-6,0,-92,-5
+"North Melbourne",18,"Collingwood",85,89,-4,6,-2,5,-5,-11,-22
+"North Melbourne",19,"Melbourne",76,92,-16,-4,5,-2,6,-5,9
+"North Melbourne",20,"St Kilda",62,93,-31,-39,-14,-18,-3,25,-11
+"North Melbourne",21,"Hawthorn",83,99,-16,0,-21,2,10,3,9
+"North Melbourne",22,"Western Bulldogs",100,77,23,7,-10,9,4,-24,3
+"North Melbourne",23,"Geelong Cats",110,125,-15,9,-20,13,11,-32,-3
+"North Melbourne",24,"Sydney Swans",70,123,-53,-27,-31,-17,5,47,-5
+"Port Adelaide",1,"North Melbourne",67,113,-46,-20,-4,-11,2,34,-6
+"Port Adelaide",2,"Essendon",133,70,63,0,17,16,2,32,6
+"Port Adelaide",3,"West Coast Eagles",90,92,-2,-4,12,-15,-6,-18,2
+"Port Adelaide",4,"Richmond",90,48,42,-4,-4,-3,-7,-49,-14
+"Port Adelaide",5,"St Kilda",67,81,-14,4,21,-1,-4,-5,-13
+"Port Adelaide",6,"Hawthorn",86,89,-3,-15,-7,4,2,30,-11
+"Port Adelaide",7,"Geelong Cats",95,65,30,1,23,18,-9,-15,13
+"Port Adelaide",8,"Adelaide Crows",75,76,-1,-6,-20,3,3,-3,-12
+"Port Adelaide",9,"Western Bulldogs",72,74,-2,-3,-24,-11,-2,37,-5
+"Port Adelaide",10,"Gold Coast SUNS",73,98,-25,-2,-7,11,4,22,3
+"Port Adelaide",11,"Carlton",58,92,-34,1,-2,8,9,30,10
+"Port Adelaide",13,"West Coast Eagles",77,71,6,2,-8,5,8,19,-5
+"Port Adelaide",14,"Sydney Swans",90,93,-3,-4,9,10,1,9,-7
+"Port Adelaide",15,"Collingwood",52,78,-26,4,8,0,-1,30,4
+"Port Adelaide",16,"Adelaide Crows",97,71,26,6,7,20,-2,32,0
+"Port Adelaide",17,"North Melbourne",73,52,21,-9,15,6,0,92,5
+"Port Adelaide",18,"St Kilda",73,87,-14,-10,-5,5,9,37,-21
+"Port Adelaide",19,"Fremantle",75,103,-28,-11,-8,0,0,33,-9
+"Port Adelaide",20,"Brisbane Lions",67,126,-59,2,-18,-2,5,3,-13
+"Port Adelaide",21,"GWS GIANTS",63,75,-12,6,-2,2,4,48,-4
+"Port Adelaide",22,"Sydney Swans",70,167,-97,-5,-13,-3,12,61,-19
+"Port Adelaide",23,"Melbourne",56,132,-76,-24,-13,14,28,33,-20
+"Port Adelaide",24,"Essendon",105,95,10,-6,-7,0,6,-7,-26
+"Richmond",1,"Carlton",71,75,-4,-11,17,-8,1,28,-4
+"Richmond",2,"Gold Coast SUNS",60,128,-68,5,-25,11,15,14,2
+"Richmond",3,"Fremantle",43,103,-60,-33,-29,-15,6,32,-8
+"Richmond",4,"Port Adelaide",48,90,-42,4,4,3,7,49,14
+"Richmond",5,"GWS GIANTS",75,131,-56,-17,5,4,7,86,2
+"Richmond",6,"North Melbourne",55,130,-75,-24,-9,-8,8,87,0
+"Richmond",7,"Melbourne",72,126,-54,-21,-14,-6,3,-1,2
+"Richmond",8,"West Coast Eagles",99,88,11,4,-16,-1,6,-3,-9
+"Richmond",9,"Adelaide Crows",61,98,-37,9,-9,-2,10,-49,-24
+"Richmond",10,"St Kilda",73,109,-36,-23,-26,-14,3,30,-10
+"Richmond",11,"Essendon",74,56,18,-1,-4,6,-1,13,8
+"Richmond",12,"Sydney Swans",56,170,-114,-18,-25,-2,15,77,4
+"Richmond",14,"Brisbane Lions",80,115,-35,-13,-5,-9,-4,12,4
+"Richmond",15,"North Melbourne",48,73,-25,-6,2,-2,7,-5,-18
+"Richmond",16,"Collingwood",72,106,-34,14,-5,1,10,-43,-24
+"Richmond",17,"Carlton",72,74,-2,-13,-1,12,7,18,4
+"Richmond",18,"Melbourne",65,111,-46,-7,-16,6,11,22,-20
+"Richmond",19,"Hawthorn",52,122,-70,-2,-9,6,10,17,-18
+"Richmond",20,"Western Bulldogs",48,105,-57,-16,-22,-2,7,47,0
+"Richmond",21,"West Coast Eagles",84,73,11,5,-7,-8,-1,2,-2
+"Richmond",22,"Adelaide Crows",54,63,-9,-12,1,1,-5,12,-8
+"Richmond",23,"St Kilda",45,94,-49,-44,-13,-14,-3,33,-28
+"Richmond",24,"Geelong Cats",76,133,-57,-4,-18,11,14,62,-10
+"St Kilda",0,"Collingwood",66,78,-12,15,23,2,3,-13,4
+"St Kilda",1,"Melbourne",107,120,-13,10,-3,5,-1,-10,-1
+"St Kilda",2,"GWS GIANTS",78,74,4,1,-9,3,-2,58,-22
+"St Kilda",3,"Brisbane Lions",80,113,-33,-6,4,-14,-10,56,8
+"St Kilda",5,"Port Adelaide",81,67,14,-4,-21,1,4,5,13
+"St Kilda",6,"Adelaide Crows",102,103,-1,-2,-9,0,0,-9,-14
+"St Kilda",7,"West Coast Eagles",143,42,101,17,11,8,2,-11,12
+"St Kilda",8,"Carlton",108,69,39,6,-4,10,5,16,7
+"St Kilda",9,"Gold Coast SUNS",60,89,-29,7,-3,18,15,-8,3
+"St Kilda",10,"Richmond",109,73,36,23,26,14,-3,-30,10
+"St Kilda",11,"Fremantle",74,104,-30,-17,-16,7,10,40,1
+"St Kilda",12,"Hawthorn",67,119,-52,17,-12,-1,-3,43,-8
+"St Kilda",13,"Sydney Swans",102,104,-2,4,-4,10,6,31,-4
+"St Kilda",14,"GWS GIANTS",96,88,8,0,-8,-10,-8,47,26
+"St Kilda",15,"Western Bulldogs",61,83,-22,19,16,-1,1,-25,2
+"St Kilda",17,"Essendon",117,50,67,6,18,1,-13,-26,19
+"St Kilda",18,"Port Adelaide",87,73,14,10,5,-5,-9,-37,21
+"St Kilda",19,"Geelong Cats",75,102,-27,0,-13,-2,7,17,29
+"St Kilda",20,"North Melbourne",93,62,31,39,14,18,3,-25,11
+"St Kilda",21,"Sydney Swans",88,107,-19,-14,-11,-7,1,18,6
+"St Kilda",22,"Carlton",62,106,-44,-1,-12,7,0,-7,-18
+"St Kilda",23,"Richmond",94,45,49,44,13,14,3,-33,28
+"St Kilda",24,"Gold Coast SUNS",80,103,-23,-5,1,-8,6,-2,8
+"Sydney Swans",0,"Carlton",132,69,63,-17,17,1,-4,31,29
+"Sydney Swans",1,"Brisbane Lions",104,60,44,0,19,-22,-19,-29,7
+"Sydney Swans",2,"Hawthorn",82,99,-17,-26,3,2,11,32,4
+"Sydney Swans",4,"West Coast Eagles",163,35,128,43,16,13,-12,-67,12
+"Sydney Swans",5,"Gold Coast SUNS",100,68,32,16,6,4,-5,-3,45
+"Sydney Swans",6,"GWS GIANTS",107,66,41,-13,11,21,24,26,-5
+"Sydney Swans",7,"Western Bulldogs",126,60,66,19,23,-5,-23,-7,0
+"Sydney Swans",8,"Melbourne",131,114,17,-6,4,-1,-7,-37,-1
+"Sydney Swans",9,"North Melbourne",105,97,8,-1,-16,-3,1,4,8
+"Sydney Swans",10,"Collingwood",81,75,6,15,15,3,-1,-31,-18
+"Sydney Swans",11,"Geelong Cats",80,107,-27,-15,-24,-4,5,31,34
+"Sydney Swans",12,"Richmond",170,56,114,18,25,2,-15,-77,-4
+"Sydney Swans",13,"St Kilda",104,102,2,-4,4,-10,-6,-31,4
+"Sydney Swans",14,"Port Adelaide",93,90,3,4,-9,-10,-1,-9,7
+"Sydney Swans",16,"Brisbane Lions",83,126,-43,2,-6,-13,-5,-64,-2
+"Sydney Swans",17,"Western Bulldogs",90,55,35,10,20,-3,-8,-44,4
+"Sydney Swans",18,"Fremantle",73,111,-38,-25,-18,-8,4,59,20
+"Sydney Swans",19,"Adelaide Crows",71,87,-16,-17,3,-13,-2,8,-12
+"Sydney Swans",20,"GWS GIANTS",139,88,51,12,6,21,3,-21,6
+"Sydney Swans",21,"St Kilda",107,88,19,14,11,7,-1,-18,-6
+"Sydney Swans",22,"Port Adelaide",167,70,97,5,13,3,-12,-61,19
+"Sydney Swans",23,"Essendon",112,76,36,7,4,7,4,-51,-15
+"Sydney Swans",24,"North Melbourne",123,70,53,27,31,17,-5,-47,5
+"West Coast Eagles",1,"Gold Coast SUNS",72,131,-59,-8,-21,-6,4,49,27
+"West Coast Eagles",2,"North Melbourne",111,94,17,20,11,-9,-13,7,-3
+"West Coast Eagles",3,"Port Adelaide",92,90,2,4,-12,15,6,18,-2
+"West Coast Eagles",4,"Sydney Swans",35,163,-128,-43,-16,-13,12,67,-12
+"West Coast Eagles",5,"Geelong Cats",76,122,-46,-25,-25,-8,9,-14,-20
+"West Coast Eagles",6,"Fremantle",41,97,-56,5,1,-2,1,-4,-3
+"West Coast Eagles",7,"St Kilda",42,143,-101,-17,-11,-8,-2,11,-12
+"West Coast Eagles",8,"Richmond",88,99,-11,-4,16,1,-6,3,9
+"West Coast Eagles",9,"Melbourne",67,99,-32,-5,-11,-2,0,-19,-12
+"West Coast Eagles",10,"GWS GIANTS",88,71,17,-6,5,-2,1,58,4
+"West Coast Eagles",11,"Collingwood",82,92,-10,-7,7,4,10,-53,-30
+"West Coast Eagles",12,"Essendon",85,55,30,-2,15,-22,-19,-2,-11
+"West Coast Eagles",13,"Port Adelaide",71,77,-6,-2,8,-5,-8,-19,5
+"West Coast Eagles",14,"North Melbourne",73,74,-1,-4,6,-4,-3,-17,-26
+"West Coast Eagles",16,"Carlton",64,117,-53,-28,-12,-14,0,56,-13
+"West Coast Eagles",17,"Adelaide Crows",74,99,-25,-5,-12,-2,-2,16,-2
+"West Coast Eagles",18,"Western Bulldogs",70,86,-16,8,3,-6,-10,13,6
+"West Coast Eagles",19,"Brisbane Lions",69,93,-24,-10,-9,4,5,31,13
+"West Coast Eagles",20,"Fremantle",42,112,-70,-22,-17,-7,6,5,-11
+"West Coast Eagles",21,"Richmond",73,84,-11,-5,7,8,1,-2,2
+"West Coast Eagles",22,"Collingwood",98,117,-19,-14,-12,-11,8,15,-6
+"West Coast Eagles",23,"GWS GIANTS",57,111,-54,-4,0,3,5,23,-5
+"West Coast Eagles",24,"Hawthorn",45,107,-62,-4,-20,-8,-2,-30,-16
+"Western Bulldogs",0,"Brisbane Lions",111,106,5,-17,-13,-6,0,7,9
+"Western Bulldogs",1,"GWS GIANTS",134,53,81,7,5,19,4,-25,-13
+"Western Bulldogs",2,"Adelaide Crows",94,88,6,12,6,7,6,-13,25
+"Western Bulldogs",4,"Essendon",99,65,34,19,18,14,3,-88,-6
+"Western Bulldogs",5,"Hawthorn",64,104,-40,-21,-1,-12,1,7,-3
+"Western Bulldogs",6,"Geelong Cats",56,131,-75,-4,-26,2,14,16,-2
+"Western Bulldogs",7,"Sydney Swans",60,126,-66,-19,-23,5,23,7,0
+"Western Bulldogs",8,"Fremantle",102,114,-12,4,-11,-8,-5,-31,-20
+"Western Bulldogs",9,"Port Adelaide",74,72,2,3,24,11,2,-37,5
+"Western Bulldogs",10,"Carlton",62,74,-12,-31,-17,-9,2,21,2
+"Western Bulldogs",11,"Melbourne",93,90,3,10,10,9,8,-32,-10
+"Western Bulldogs",12,"Collingwood",97,93,4,7,15,6,9,17,-10
+"Western Bulldogs",13,"Hawthorn",77,71,6,-14,-18,-4,8,47,-3
+"Western Bulldogs",14,"Adelaide Crows",64,121,-57,-20,3,7,9,35,-14
+"Western Bulldogs",15,"St Kilda",83,61,22,-19,-16,1,-1,25,-2
+"Western Bulldogs",17,"Sydney Swans",55,90,-35,-10,-20,3,8,44,-4
+"Western Bulldogs",18,"West Coast Eagles",86,70,16,-8,-3,6,10,-13,-6
+"Western Bulldogs",19,"Gold Coast SUNS",77,68,9,-18,-10,-8,-5,43,-20
+"Western Bulldogs",20,"Richmond",105,48,57,16,22,2,-7,-47,0
+"Western Bulldogs",21,"Fremantle",41,78,-37,20,-16,8,11,-35,-1
+"Western Bulldogs",22,"North Melbourne",77,100,-23,-7,10,-9,-4,24,-3
+"Western Bulldogs",23,"Carlton",82,82,0,-9,10,-3,0,29,-7
+"Western Bulldogs",24,"Melbourne",108,87,21,3,-9,-9,-3,-33,-17

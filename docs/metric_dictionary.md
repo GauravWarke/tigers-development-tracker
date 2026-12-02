@@ -37,3 +37,15 @@ Purpose: the match side of a training-versus-match comparison. These are the num
 | Per full game (match demand) | Average over player-games of count ÷ (time on ground % ÷ 100), for contested possessions, pressure acts, tackles and disposals | count per full game | Richmond; top four; whole league; same position group | Finals; games under 20% time on ground | What one full game asks of a player in that role. A drill can be coded for the same stats and compared. |
 | Top four | The four clubs with the most 2026 home-and-away wins, ties split by percentage: Fremantle, Sydney, Brisbane, Geelong | list | All 18 clubs | Finals | The standard Richmond is aiming for. |
 | Gap to top four | Richmond per full game minus top four per full game; the chart shows it as a % of the top four value | count, or % | Same position group | as above | Below zero = Richmond players in that role did less than players at the best clubs. |
+
+## Club comparisons (R/07_team_comparisons.R)
+
+The same metrics as above, worked out for every club, so the dashboard can put Richmond next to any club picked from a dropdown.
+
+| Comparison | Formula | Where it appears |
+| --- | --- | --- |
+| Match demands vs a club | Per full game by position group, as in R/06, for the chosen club (or the top four together). Gap % = (Richmond − club) ÷ club × 100 | Page 07 |
+| Average quarter margin vs a club | Each club's quarter score minus its opponent's, averaged over its 23 home-and-away games | Page 03, lower chart |
+| Match by match vs a club | Each game's team number minus its opponent's number that day (margin, contested possessions, inside 50s, clearances, turnovers, pressure acts, tackles), by round | Page 02, lower chart |
+
+Note: in the match-by-match chart the two clubs played different opponents each round, so a single round is not a head-to-head. Read the season averages and the overall pattern.

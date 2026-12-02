@@ -10,7 +10,8 @@ dir.create("app/data", showWarnings = FALSE)
 for (f in c("team_richmond_profile.csv", "team_richmond_quarters.csv", "team_league_link.csv",
             "team_margin_model.csv", "richmond_five_seasons.csv",
             "young_tracker_2026.csv", "young_tracker_by_game_2026.csv",
-            "match_demands_2026.csv")) {
+            "match_demands_2026.csv", "match_demands_by_team_2026.csv",
+            "quarters_by_team_2026.csv", "team_matches_2026.csv")) {
   file.copy(file.path("outputs", f), file.path("app/data", f), overwrite = TRUE)
 }
 
