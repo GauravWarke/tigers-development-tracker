@@ -30,3 +30,10 @@ Public data only: no Champion Data pressure rating, GPS or vision. One season. A
 
 ## Worked example: Sam Cumming
 Raw rows: `outputs/young_tracker_by_game_2026.csv` (filter player_name = Sam Cumming): one row per game with time on ground and counts. Each count is divided by time on ground ÷ 100, those values are averaged to give his per-full-game rate, which is ranked against 194 league under-23s to give his percentile in `outputs/young_tracker_2026.csv`.
+
+
+---
+
+## Copyright
+
+© 2026 Gaurav Warke. All rights reserved. This project is shared for viewing only. Copying, reusing, reverse engineering or using it to train AI is not permitted without written permission. See [LICENSE](LICENSE). To ask for permission, contact me on [LinkedIn](https://www.linkedin.com/in/gaurav-warke-b5493b394).
